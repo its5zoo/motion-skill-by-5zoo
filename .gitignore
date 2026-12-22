@@ -34,3 +34,4 @@ reference*/
 
 .ruff_cache/
 .pytest_cache/
+!references/
